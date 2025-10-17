@@ -1,5 +1,5 @@
 import StyleDictionary from 'style-dictionary';
-import { Volume } from '@bundled-es-modules/memfs';
+import { Volume } from 'memfs';
 import { LitElement, html, css } from 'lit';
 import { extname, join } from 'path-unified/posix';
 import '@shoelace-style/shoelace/dist/components/radio-button/radio-button.js';

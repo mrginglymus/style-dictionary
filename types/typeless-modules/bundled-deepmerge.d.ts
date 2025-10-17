@@ -1,1 +1,1 @@
-declare module '@bundled-es-modules/deepmerge';
+declare module 'deepmerge';

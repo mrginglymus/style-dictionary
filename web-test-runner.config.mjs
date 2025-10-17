@@ -1,7 +1,7 @@
 import { playwrightLauncher } from '@web/test-runner-playwright';
 import { snapshotPlugin } from '@web/test-runner-commands/plugins';
 import fs from 'node:fs';
-import { glob } from '@bundled-es-modules/glob';
+import { glob } from 'glob';
 import { readZIP } from './lib/utils/convertToDTCG.js';
 
 /** @type {string[]} */

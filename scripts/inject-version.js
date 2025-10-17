@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { globSync } from '@bundled-es-modules/glob';
+import { globSync } from 'glob';
 import { execSync } from 'child_process';
 
 const { version, name } = JSON.parse(fs.readFileSync('package.json', 'utf-8'));

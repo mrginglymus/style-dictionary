@@ -14,7 +14,7 @@ import { expect } from 'chai';
 import StyleDictionary from 'style-dictionary';
 import { fs } from 'style-dictionary/fs';
 import { clearOutput, fileExists } from './__helpers.js';
-import memfs from '@bundled-es-modules/memfs';
+import memfs from 'memfs';
 import { formats, transformGroups } from '../lib/enums/index.js';
 
 const { cssVariables } = formats;
